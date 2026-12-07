@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pragmatic Chinese Writing (Prose & PPT)"
+  short_description: "务实中文学术/技术长文写作、去AI味微创改写与中文PPT/口播写作审计一体化技能（零依赖脚本+Word引文保护修订+PPTX体检）"
+  default_prompt: "请自动识别当前任务属于中文学术/务实长文（模式 A）还是中文 PPT/口播汇报（模式 B），按务实中文规范完成起草或微创改写，保留学科术语与实测数据，并运行对应脚本完成验收。"
